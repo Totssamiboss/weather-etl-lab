@@ -1,0 +1,31 @@
+# Environments & Secrets
+.env
+.env.local
+venv/
+.venv/
+env/
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Output artifacts
+weather_report.md
+*.md.tmp
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.bat
+gui_launcher.py
+view_db.py

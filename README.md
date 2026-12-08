@@ -130,11 +130,6 @@ LOG_LEVEL=WARNING
 ```bash
 python main.py
 ```
-
-Дополнительные аргументы командной строки:
-- `python main.py --city "Москва"` — указать город вручную вместо автоопределения по IP.
-- `python main.py --output custom_report.md` — сохранить отчёт в указанный файл.
-
 ---
 
 ## Схема базы данных (`weather_forecast`)
